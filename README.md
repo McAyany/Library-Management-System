@@ -104,6 +104,6 @@ The main deliverables is:
 
 ## Author
 
-Assignment created by **Zacharia Obala
+Assignment created by **Zacharia Obala**
 Course: Database Management Systems
 Date:  24 September 2025
